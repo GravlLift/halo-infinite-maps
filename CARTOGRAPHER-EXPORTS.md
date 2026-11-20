@@ -41,6 +41,19 @@ setTimeout(() => URL.revokeObjectURL(url), 5000);
 
 Repeat for every map with a floor plan that matches a map entry in `data/backgrounds.json`. `floorImage` uses Cartographer's own floor/terrain renderer. The chosen `-x` orientation and 4096-pixel long edge must remain consistent when regenerating calibrations.
 
+## Apply the Shared Color Grade
+
+All 90 backgrounds, including legacy and Cartographer-derived images, use the same Halo Query slate grade. For each pixel, compute normalized luminance `L = 0.2126R + 0.7152G + 0.0722B`, with RGB channels normalized to 0..1, then linearly interpolate the output RGB between these stops:
+
+| Luminance | Output color |
+| --------- | ------------ |
+| 0.00      | `#1a202c`    |
+| 0.30      | `#4a5568`    |
+| 0.72      | `#a0aec0`    |
+| 1.00      | `#e2e8f0`    |
+
+Leave each pixel's alpha unchanged. Keep image dimensions and original filenames; encode WebP at quality 95, alpha quality 100, effort 5. This reduces Cartographer's strong cyan/blue saturation and gives older grayscale backgrounds a matching cool slate tint without changing transparent framing.
+
 ## Calibrate to Film Coordinates
 
 Fetch `/api/geometry/<levelId>` for each selected level. The geometry rings are the source used by the renderer. Compute their min/max X/Y across every ring, then form the padded frame used by Cartographer's `ringBox`:
