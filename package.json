@@ -7,8 +7,7 @@
   "types": "src/index.ts",
   "scripts": {
     "test": "tsx --test src/*.test.ts",
-    "typecheck": "tsc -p tsconfig.json --noEmit",
-    "build:catalog": "tsx scripts/build-catalog.ts"
+    "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
     "@types/node": "^24.5.2",

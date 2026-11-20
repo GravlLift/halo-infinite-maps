@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 import {
@@ -17,6 +18,44 @@ describe('mapBackgroundFor', () => {
     assert.ok(bg);
     assert.match(bg.image, /\.(png|webp)$/);
     assert.ok(bg.maxX > bg.minX && bg.maxY > bg.minY);
+  });
+
+  it('uses Cartographer image data under the original filenames', () => {
+    const backgrounds = {
+      Aquarius: 'ctf_aquarius.webp',
+      Bazaar: 'ctf_bazaar.webp',
+      Behemoth: 'va_behemoth.webp',
+      Breaker: 'ctf_breaker.webp',
+      Catalyst: 'catalyst.webp',
+      Chasm: 'chasm.webp',
+      Cliffhanger: 'ridgeline.webp',
+      Deadlock: 'btb_drydock.webp',
+      Forbidden: 'ctf_forbidden.webp',
+      Forest: 'forest.webp',
+      Fragmentation: 'btb_fragmentation.webp',
+      Highpower: 'btb_highpower.webp',
+      Illusion: 'ctf_illusion.webp',
+      'Launch Site': 'va_launchsite.webp',
+      'Live Fire': 'sgh_interlock.webp',
+      Oasis: 'btb_exiled.webp',
+      Prism: 'sgh_crystalcaves.webp',
+      Recharge: 'sgh_blueprint.webp',
+      Scarr: 'btb_engine.webp',
+      Streets: 'sgh_streets.webp',
+    };
+
+    for (const [mapName, image] of Object.entries(backgrounds)) {
+      const bg = mapBackgroundFor(mapName);
+      assert.ok(bg, mapName);
+      assert.equal(bg.image, image);
+      assert.ok(existsSync(new URL(`../images/${bg.image}`, import.meta.url)));
+      assert.ok(bg.maxX > bg.minX && bg.maxY > bg.minY);
+    }
+
+    assert.equal(
+      mapBackgroundFor('Aquarius - Ranked')?.image,
+      mapBackgroundFor('Aquarius')?.image,
+    );
   });
 
   it('is undefined for an unknown map', () => {
