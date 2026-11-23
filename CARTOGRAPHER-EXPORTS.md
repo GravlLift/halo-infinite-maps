@@ -75,8 +75,6 @@ Keep each entry's existing film-space `bounds` and name/index aliases. Change it
 
 Use the `image` value already stored in the matching `backgrounds.json` entry as the destination filename. Overwrite that existing image with the exported WebP bytes; do not add a second `cartographer-*.webp` file. This preserves current consumers and avoids duplicate map images.
 
-Run Halo Query's existing `scripts/sync-map-images.mjs` from `packages/halo-query` to refresh `public/map-backgrounds/`.
-
 ## Validate
 
 - Run `npm test -w @gravllift/halo-infinite-maps` and `npm run typecheck -w @gravllift/halo-infinite-maps`.
