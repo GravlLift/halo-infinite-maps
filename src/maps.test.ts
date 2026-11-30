@@ -18,6 +18,7 @@ describe('mapBackgroundFor', () => {
     assert.ok(bg);
     assert.match(bg.image, /\.(png|webp)$/);
     assert.ok(bg.maxX > bg.minX && bg.maxY > bg.minY);
+    assert.ok(bg.xToYUnitRatio > 0);
   });
 
   it('uses Cartographer image data under the original filenames', () => {
@@ -55,6 +56,10 @@ describe('mapBackgroundFor', () => {
     assert.equal(
       mapBackgroundFor('Aquarius - Ranked')?.image,
       mapBackgroundFor('Aquarius')?.image,
+    );
+    assert.equal(
+      mapBackgroundFor('Aquarius')?.xToYUnitRatio,
+      (38.79729 + 39.014282) / (18.353075 + 27.861597),
     );
   });
 
@@ -103,6 +108,23 @@ describe('ranked Fortress', () => {
     assert.ok(normalizedPerMeter(ranked));
     assert.equal(normalizedPerMeter(ranked), normalizedPerMeter(fortress));
     assert.deepEqual(filmWorldBoundsFor(ranked), filmWorldBoundsFor(fortress));
+  });
+});
+
+describe('ranked Catalyst', () => {
+  it('resolves the ranked asset ID to its team flag spawns', () => {
+    const objectives = mapObjectivesFor(
+      '74b8c681-a3b0-422b-9fea-c111d3c979da',
+      GameVariantCategory.MultiplayerCtf,
+    );
+    assert.deepEqual(
+      objectives
+        .filter(
+          (objective) => objective.role === 'flag_spawn' && objective.team >= 0,
+        )
+        .map((objective) => objective.team),
+      [0, 1],
+    );
   });
 });
 

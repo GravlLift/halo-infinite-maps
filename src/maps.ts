@@ -105,6 +105,9 @@ const MAP_ALIASES: Record<string, string> = {
   // Fortress (ranked variant)
   'a54808fb-9bf5-432a-a3c3-f76cbea944c1':
     '0d1c9255-d912-416c-befc-5f3e5e176df2',
+  // Catalyst (ranked variant)
+  '74b8c681-a3b0-422b-9fea-c111d3c979da':
+    'e859cf75-9b8a-429a-91be-2376681c8537',
   // Bazaar API asset ID
   '298d5036-cd43-47b3-a4bd-31e127566593':
     '3e1e4cec-4f2c-44c6-b8d2-96b85c66c702',
@@ -145,6 +148,8 @@ export interface MapBackground {
   maxX: number;
   minY: number;
   maxY: number;
+  /** Map-world units represented by one normalized X unit, relative to Y. */
+  xToYUnitRatio: number;
 }
 
 interface BackgroundCalibration {
@@ -184,6 +189,7 @@ export function mapBackgroundFor(mapName: string): MapBackground | undefined {
     maxX: (cal.originX + width - minX) / spanX,
     minY: (cal.originY - height - minY) / spanY,
     maxY: (cal.originY - minY) / spanY,
+    xToYUnitRatio: spanX / spanY,
   };
 }
 
