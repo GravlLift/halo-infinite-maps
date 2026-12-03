@@ -1,6 +1,7 @@
 import { existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
+import backgrounds from '../data/backgrounds.json';
 import {
   filmLayoutFor,
   filmPlaneBoundsFor,
@@ -14,7 +15,7 @@ import {
 
 describe('mapBackgroundFor', () => {
   it('returns an image file name and normalized extents', () => {
-    const bg = mapBackgroundFor('Solitude');
+    const bg = mapBackgroundFor('f1cc3b4e-471c-4ec5-b855-1db7d9e6ce42');
     assert.ok(bg);
     assert.match(bg.image, /\.(png|webp)$/);
     assert.ok(bg.maxX > bg.minX && bg.maxY > bg.minY);
@@ -23,48 +24,78 @@ describe('mapBackgroundFor', () => {
 
   it('uses Cartographer image data under the original filenames', () => {
     const backgrounds = {
-      Aquarius: 'ctf_aquarius.webp',
-      Bazaar: 'ctf_bazaar.webp',
-      Behemoth: 'va_behemoth.webp',
-      Breaker: 'ctf_breaker.webp',
-      Catalyst: 'catalyst.webp',
-      Chasm: 'chasm.webp',
-      Cliffhanger: 'ridgeline.webp',
-      Deadlock: 'btb_drydock.webp',
-      Forbidden: 'ctf_forbidden.webp',
-      Forest: 'forest.webp',
-      Fragmentation: 'btb_fragmentation.webp',
-      Highpower: 'btb_highpower.webp',
-      Illusion: 'ctf_illusion.webp',
-      'Launch Site': 'va_launchsite.webp',
-      'Live Fire': 'sgh_interlock.webp',
-      Oasis: 'btb_exiled.webp',
-      Prism: 'sgh_crystalcaves.webp',
-      Recharge: 'sgh_blueprint.webp',
-      Scarr: 'btb_engine.webp',
-      Streets: 'sgh_streets.webp',
+      'c395f3ac-4614-45f9-a83a-56f69e8ae962': 'ctf_aquarius.webp',
+      '298d5036-cd43-47b3-a4bd-31e127566593': 'ctf_bazaar.webp',
+      'e9a5a982-6c4e-4db6-9383-7b03671460eb': 'va_behemoth.webp',
+      'e6cbfe01-665b-4a8c-bf3a-d63a65a7c890': 'ctf_breaker.webp',
+      'e859cf75-9b8a-429a-91be-2376681c8537': 'catalyst.webp',
+      'a455572d-3141-48bc-ac55-dac78d9b52c9': 'chasm.webp',
+      '5324364b-39a8-4f93-96a6-b80a1f18ce8a': 'ridgeline.webp',
+      '08607bf4-6abe-4a5b-9547-290a6cc1433e': 'btb_drydock.webp',
+      '87c03bfd-2db3-4a5b-bbf9-d5369c5894d1': 'ctf_forbidden.webp',
+      'e8d56863-9ad4-4efe-9059-81270884589c': 'forest.webp',
+      '4f196016-0101-4844-8358-2504f7c44656': 'btb_fragmentation.webp',
+      '33c6505d-1cfa-43c6-9fa9-311eb0502ad9': 'btb_highpower.webp',
+      '9e821f5e-042f-407c-97f3-de165b1cdb26': 'ctf_illusion.webp',
+      '5646ce03-a86e-40d7-9cac-08d442d32606': 'va_launchsite.webp',
+      '6c01f693-c968-4a71-b157-efc35ffcf71f': 'sgh_interlock.webp',
+      '6aa0a116-66a6-4242-a1b3-41aa417d6dc6': 'btb_exiled.webp',
+      '2fdb8370-e5ac-4a1a-bdce-a08bc738b9ad': 'sgh_crystalcaves.webp',
+      '2b6d2baf-7645-4e16-8a80-c7006f595812': 'sgh_blueprint.webp',
+      '247637f8-1ed2-47de-8ff0-fd4b68f50888': 'btb_engine.webp',
+      '9c7b0b0f-e933-4c2d-9d4a-3e4500d0de99': 'sgh_streets.webp',
     };
 
-    for (const [mapName, image] of Object.entries(backgrounds)) {
-      const bg = mapBackgroundFor(mapName);
-      assert.ok(bg, mapName);
+    for (const [mapId, image] of Object.entries(backgrounds)) {
+      const bg = mapBackgroundFor(mapId);
+      assert.ok(bg, mapId);
       assert.equal(bg.image, image);
       assert.ok(existsSync(new URL(`../images/${bg.image}`, import.meta.url)));
       assert.ok(bg.maxX > bg.minX && bg.maxY > bg.minY);
     }
 
     assert.equal(
-      mapBackgroundFor('Aquarius - Ranked')?.image,
-      mapBackgroundFor('Aquarius')?.image,
+      mapBackgroundFor('667072ae-ba00-4414-adda-8203e8c49295')?.image,
+      mapBackgroundFor('c395f3ac-4614-45f9-a83a-56f69e8ae962')?.image,
     );
     assert.equal(
-      mapBackgroundFor('Aquarius')?.xToYUnitRatio,
+      mapBackgroundFor('c395f3ac-4614-45f9-a83a-56f69e8ae962')?.xToYUnitRatio,
       (38.79729 + 39.014282) / (18.353075 + 27.861597),
     );
   });
 
   it('is undefined for an unknown map', () => {
     assert.equal(mapBackgroundFor('No Such Map'), undefined);
+    assert.equal(mapBackgroundFor('Solitude - Ranked'), undefined);
+    assert.equal(mapBackgroundFor('ctf_aquarius'), undefined);
+  });
+
+  it('resolves backgrounds using map asset IDs', () => {
+    assert.equal(
+      mapBackgroundFor('4a5e5612-2b2e-4375-a0b3-9335a68815f3')?.image,
+      '4a5e5612-2b2e-4375-a0b3-9335a68815f3.webp',
+    );
+    assert.deepEqual(
+      mapBackgroundFor('298d5036-cd43-47b3-a4bd-31e127566593'),
+      mapBackgroundFor('3e1e4cec-4f2c-44c6-b8d2-96b85c66c702'),
+    );
+    assert.ok(mapBackgroundFor('298d5036-cd43-47b3-a4bd-31e127566593'));
+  });
+
+  it('covers every background with valid asset ID mappings', () => {
+    const entries: Record<string, { image: string }> = backgrounds.entries;
+    const covered = new Set<string>();
+    for (const [mapId, key] of Object.entries(backgrounds.index)) {
+      if (!/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/.test(mapId))
+        continue;
+      assert.ok(entries[key], mapId);
+      assert.equal(mapBackgroundFor(mapId)?.image, entries[key].image);
+      covered.add(key);
+    }
+    assert.deepEqual(
+      Object.keys(entries).filter((key) => !covered.has(key)),
+      [],
+    );
   });
 });
 

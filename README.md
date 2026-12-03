@@ -11,7 +11,7 @@ Halo Infinite map data, self-contained.
 import { mapBackgroundFor, mapObjectivesFor } from '@gravllift/halo-infinite-maps';
 ```
 
-`mapBackgroundFor` returns an image file name; serve `images/` however your app prefers.
+`mapBackgroundFor` accepts a map asset ID and returns an image file name; serve `images/` however your app prefers.
 
 Several backgrounds now contain images exported from [OpenSpartan Cartographer](https://github.com/OpenSpartan/cartographer) 1.0.2, while retaining their original filenames. Their catalog calibration converts Cartographer map coordinates into film space, including the quarter-turn and 0.1 scale verified against Aquarius objectives. `CARTOGRAPHER-LICENSE.txt` contains the MIT license for Cartographer's software; it does not establish redistribution rights for the Halo Infinite map imagery in these exports.
 

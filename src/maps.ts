@@ -167,16 +167,17 @@ const backgroundEntries: Record<string, BackgroundCalibration> =
   backgroundCatalog.entries;
 const backgroundIndex: Record<string, string> = backgroundCatalog.index;
 
-function backgroundCalibration(mapName: string) {
-  const name = mapName.toLowerCase();
-  const key =
-    backgroundIndex[name] ?? backgroundIndex[name.replace(/ - ranked$/, '')];
+function backgroundCalibration(mapId: string) {
+  const id = mapId.toLowerCase();
+  if (!/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/.test(id))
+    return undefined;
+  const key = backgroundIndex[id] ?? backgroundIndex[MAP_ALIASES[id]];
   return key ? backgroundEntries[key] : undefined;
 }
 
 /** The pre-rendered top-down image of a map, placed in normalized film space. */
-export function mapBackgroundFor(mapName: string): MapBackground | undefined {
-  const cal = backgroundCalibration(mapName);
+export function mapBackgroundFor(mapId: string): MapBackground | undefined {
+  const cal = backgroundCalibration(mapId);
   if (!cal) return undefined;
   const { minX, maxX, minY, maxY } = cal.bounds;
   const spanX = maxX - minX;
