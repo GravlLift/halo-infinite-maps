@@ -6,9 +6,7 @@ import {
   filmLayoutFor,
   filmPlaneBoundsFor,
   filmWorldBoundsFor,
-  GameVariantCategory,
   mapBackgroundFor,
-  mapObjectivesFor,
   normalizedPerMeter,
   weaponPadsFor,
 } from './maps';
@@ -124,59 +122,19 @@ describe('filmLayoutFor', () => {
 });
 
 describe('ranked Fortress', () => {
-  it('uses the Fortress objectives and film coordinates', () => {
+  it('uses the Fortress film coordinates', () => {
     const ranked = 'a54808fb-9bf5-432a-a3c3-f76cbea944c1';
     const fortress = '0d1c9255-d912-416c-befc-5f3e5e176df2';
-    const objectives = mapObjectivesFor(
-      ranked,
-      GameVariantCategory.MultiplayerCtf,
-    );
-    assert.ok(objectives.some((objective) => objective.role === 'flag_spawn'));
-    assert.deepEqual(
-      objectives,
-      mapObjectivesFor(fortress, GameVariantCategory.MultiplayerCtf),
-    );
     assert.ok(normalizedPerMeter(ranked));
     assert.equal(normalizedPerMeter(ranked), normalizedPerMeter(fortress));
     assert.deepEqual(filmWorldBoundsFor(ranked), filmWorldBoundsFor(fortress));
   });
 });
 
-describe('ranked Catalyst', () => {
-  it('resolves the ranked asset ID to its team flag spawns', () => {
-    const objectives = mapObjectivesFor(
-      '74b8c681-a3b0-422b-9fea-c111d3c979da',
-      GameVariantCategory.MultiplayerCtf,
-    );
-    assert.deepEqual(
-      objectives
-        .filter(
-          (objective) => objective.role === 'flag_spawn' && objective.team >= 0,
-        )
-        .map((objective) => objective.team),
-      [0, 1],
-    );
-  });
-});
-
 describe('ranked Origin', () => {
-  it('uses the Origin team flag spawns and film coordinates', () => {
+  it('uses the Origin film coordinates', () => {
     const ranked = '46a8319c-2c63-46ee-9382-788906dcb049';
     const origin = 'b302eb62-da9a-480b-a409-3c89df8c1a04';
-    const objectives = mapObjectivesFor(
-      ranked,
-      GameVariantCategory.MultiplayerCtf,
-    );
-    assert.deepEqual(
-      objectives
-        .filter((objective) => objective.role === 'flag_spawn')
-        .map((objective) => objective.team),
-      [0, 1],
-    );
-    assert.deepEqual(
-      objectives,
-      mapObjectivesFor(origin, GameVariantCategory.MultiplayerCtf),
-    );
     assert.equal(normalizedPerMeter(ranked), normalizedPerMeter(origin));
     assert.deepEqual(filmPlaneBoundsFor(ranked), filmPlaneBoundsFor(origin));
   });

@@ -4,7 +4,6 @@ export {
   filmPlaneBoundsFor,
   filmWorldBoundsFor,
   mapBackgroundFor,
-  mapObjectivesFor,
   normalizedPerMeter,
   weaponPadsFor,
 } from './maps';

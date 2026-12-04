@@ -1,0 +1,719 @@
+{
+  "003c828e-c2b3-43b5-b482-4005f9d4ec25": {
+    "name": "Forest - Ranked",
+    "bounds": {
+      "minX": -59.680088,
+      "maxX": 25.232569,
+      "minY": -42.27246,
+      "maxY": 51.440674
+    }
+  },
+  "01af558d-53ab-4f05-ba68-92d805fc6260": {
+    "name": "Isolation",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "052956b4-06d1-4f78-9938-6b43c66bb223": {
+    "name": "Oasis Sentry Defense",
+    "bounds": {
+      "minX": -191.43637,
+      "maxX": 146.81325,
+      "minY": -151.62828,
+      "maxY": 140.49544
+    }
+  },
+  "08607bf4-6abe-4a5b-9547-290a6cc1433e": {
+    "name": "Deadlock",
+    "bounds": {
+      "minX": -250,
+      "maxX": 250,
+      "minY": -250,
+      "maxY": 250
+    }
+  },
+  "0d1c9255-d912-416c-befc-5f3e5e176df2": {
+    "name": "Fortress",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "0d849a52-fedb-4aea-b5a3-caee268f1f49": {
+    "name": "Fragmentation Heavies",
+    "bounds": {
+      "minX": -1136.2743,
+      "maxX": 543.44055,
+      "minY": -702.29663,
+      "maxY": 784.0803
+    }
+  },
+  "105f5d84-8de1-4908-af3a-1c4f3bf9d642": {
+    "name": "Vagabond",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "142a5e23-46de-4429-a232-aac4e6459a11": {
+    "name": "Highpower Sentry Defense",
+    "bounds": {
+      "minX": -1753.5928,
+      "maxX": 2287.1992,
+      "minY": -2474.1824,
+      "maxY": 3033.661
+    }
+  },
+  "1a6cfc2e-ec86-48e1-9464-1ce1bff6ed48": {
+    "name": "Lattice - Ranked",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "1ede38fa-4d30-4dfa-a8b7-5d08bf4e46e3": {
+    "name": "Fortitude",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "247637f8-1ed2-47de-8ff0-fd4b68f50888": {
+    "name": "Scarr",
+    "bounds": {
+      "minX": -70.57142,
+      "maxX": 68.996315,
+      "minY": -48.46288,
+      "maxY": 41.17087
+    }
+  },
+  "255bbe78-b191-476e-b0ae-0763c3bc2f44": {
+    "name": "Opulence",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "2890782c-0a33-4f2c-a468-e3a7d6cd6db4": {
+    "name": "Shiro",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "2b6d2baf-7645-4e16-8a80-c7006f595812": {
+    "name": "Recharge",
+    "bounds": {
+      "minX": -993.9214,
+      "maxX": 1713.4697,
+      "minY": -1320.3536,
+      "maxY": 1320.3536
+    }
+  },
+  "2be34415-bc96-4d02-875c-c4f2aa135f89": {
+    "name": "Nemesis",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "2c9f3490-6be2-4d90-9015-02095651e91e": {
+    "name": "Command",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "2fdb8370-e5ac-4a1a-bdce-a08bc738b9ad": {
+    "name": "Prism",
+    "bounds": {
+      "minX": -114.45093,
+      "maxX": 28.68396,
+      "minY": -27.205103,
+      "maxY": 68.92768
+    }
+  },
+  "309253f8-7a75-48ff-83e1-e7fb3db2ac47": {
+    "name": "Live Fire - Ranked",
+    "bounds": {
+      "minX": -16.719454,
+      "maxX": 46.513535,
+      "minY": -10.102863,
+      "maxY": 53.67172
+    },
+    "quant": {
+      "axisWidths": [
+        12,
+        12,
+        11
+      ],
+      "regionIndexBits": 2
+    }
+  },
+  "33075df7-01c8-40e1-8b3e-1baee0054c76": {
+    "name": "Shogun",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "336b5174-3579-4fd8-b2f0-922e4a5f7628": {
+    "name": "Recharge - Ranked",
+    "bounds": {
+      "minX": -993.9214,
+      "maxX": 1713.4697,
+      "minY": -1320.3536,
+      "maxY": 1320.3536
+    }
+  },
+  "33c6505d-1cfa-43c6-9fa9-311eb0502ad9": {
+    "name": "Highpower",
+    "bounds": {
+      "minX": -1753.5928,
+      "maxX": 2287.1992,
+      "minY": -2474.1824,
+      "maxY": 3033.661
+    }
+  },
+  "3e1e4cec-4f2c-44c6-b8d2-96b85c66c702": {
+    "name": "Bazaar",
+    "bounds": {
+      "minX": -973.866,
+      "maxX": 179.37695,
+      "minY": -361.43918,
+      "maxY": 1047.0077
+    },
+    "quant": {
+      "axisWidths": [
+        17,
+        17,
+        16
+      ],
+      "regionIndexBits": 1
+    }
+  },
+  "410f1c01-aca6-4567-9df5-9b16bd550cb2": {
+    "name": "Snowbound",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "41217472-3020-4bd8-bce9-b2a2b0d50896": {
+    "name": "Refuge",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "4a5e5612-2b2e-4375-a0b3-9335a68815f3": {
+    "name": "Solitude - Ranked",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "4bffd021-92c0-422b-8b6e-8f595511458c": {
+    "name": "Cliffside",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "4f196016-0101-4844-8358-2504f7c44656": {
+    "name": "Fragmentation",
+    "bounds": {
+      "minX": -1136.2743,
+      "maxX": 543.44055,
+      "minY": -702.29663,
+      "maxY": 784.0803
+    }
+  },
+  "4fd75c74-5098-47ce-b6d3-4540df3f9b8e": {
+    "name": "Deadlock Heavies",
+    "bounds": {
+      "minX": -250,
+      "maxX": 250,
+      "minY": -250,
+      "maxY": 250
+    }
+  },
+  "504ebf22-12b6-46c3-a9c1-ea20ca5bf03c": {
+    "name": "Goliath",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "5324364b-39a8-4f93-96a6-b80a1f18ce8a": {
+    "name": "Cliffhanger",
+    "bounds": {
+      "minX": -41.102932,
+      "maxX": 72.109375,
+      "minY": -56.606728,
+      "maxY": 57.211975
+    }
+  },
+  "5646ce03-a86e-40d7-9cac-08d442d32606": {
+    "name": "Launch Site",
+    "bounds": {
+      "minX": -631.04297,
+      "maxX": 631.04297,
+      "minY": -642.97345,
+      "maxY": 642.97345
+    }
+  },
+  "63d634be-0319-489d-8c21-9c4e012f664f": {
+    "name": "Curfew",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "648ae7aa-c5d0-4f80-861a-79eb30440fcb": {
+    "name": "The Pit",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "667072ae-ba00-4414-adda-8203e8c49295": {
+    "name": "Aquarius - Ranked",
+    "bounds": {
+      "minX": -39.014282,
+      "maxX": 38.79729,
+      "minY": -27.861597,
+      "maxY": 18.353075
+    }
+  },
+  "6aa0a116-66a6-4242-a1b3-41aa417d6dc6": {
+    "name": "Oasis",
+    "bounds": {
+      "minX": -191.43637,
+      "maxX": 146.81325,
+      "minY": -151.62828,
+      "maxY": 140.49544
+    }
+  },
+  "6c01f693-c968-4a71-b157-efc35ffcf71f": {
+    "name": "Live Fire",
+    "bounds": {
+      "minX": -16.719454,
+      "maxX": 46.513535,
+      "minY": -10.102863,
+      "maxY": 53.67172
+    },
+    "quant": {
+      "axisWidths": [
+        12,
+        12,
+        11
+      ],
+      "regionIndexBits": 2
+    }
+  },
+  "76043dc6-2724-45e2-9b5a-6fe2e75da588": {
+    "name": "Elevation",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "78da545f-a168-4a5e-9c8d-dd379067c352": {
+    "name": "Absolution",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "7a9265af-a880-487b-8829-68d88fcfb145": {
+    "name": "Starboard",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "7f56a242-c93a-4a19-b084-a9bf9cdd0246": {
+    "name": "Oasis Heavies",
+    "bounds": {
+      "minX": -191.43637,
+      "maxX": 146.81325,
+      "minY": -151.62828,
+      "maxY": 140.49544
+    }
+  },
+  "87c03bfd-2db3-4a5b-bbf9-d5369c5894d1": {
+    "name": "Forbidden",
+    "bounds": {
+      "minX": -41.11919,
+      "maxX": 41.348022,
+      "minY": -32.20354,
+      "maxY": 30.58435
+    }
+  },
+  "8be179f7-8940-4868-b881-44cad1ca8711": {
+    "name": "Corpo",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "921aebb1-783d-45e4-bacd-7ad869fa8dae": {
+    "name": "Domicile",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "944396dd-5661-4a16-b1d8-a6053f762c55": {
+    "name": "",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "953dc3e2-943f-4ae3-abdd-b4be2a6a7a3a": {
+    "name": "Breaker Heavies",
+    "bounds": {
+      "minX": -50.430653,
+      "maxX": 46.284206,
+      "minY": -59.508266,
+      "maxY": 72.88043
+    }
+  },
+  "95b69e4b-485f-4c6c-9b00-4bd68c94c1e9": {
+    "name": "Sylvanus",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "98783453-ce40-4020-9e87-62099a290b62": {
+    "name": "Smallhalla",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "98a83f87-2420-48c6-93f8-cc6b62d73235": {
+    "name": "Kaiketsu",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "9ad226d8-8947-4c5b-95bc-d220187698c1": {
+    "name": "Banished Narrows",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "9c7b0b0f-e933-4c2d-9d4a-3e4500d0de99": {
+    "name": "Streets",
+    "bounds": {
+      "minX": -24.32224,
+      "maxX": 27.407486,
+      "minY": -23.018236,
+      "maxY": 29.866623
+    }
+  },
+  "9e821f5e-042f-407c-97f3-de165b1cdb26": {
+    "name": "Illusion",
+    "bounds": {
+      "minX": -1233.902,
+      "maxX": 1233.902,
+      "minY": -1130.1733,
+      "maxY": 1130.1733
+    }
+  },
+  "a289bafe-102e-4363-98f7-80b596007338": {
+    "name": "Obituary",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "a455572d-3141-48bc-ac55-dac78d9b52c9": {
+    "name": "Chasm",
+    "bounds": {
+      "minX": -1233.902,
+      "maxX": 1233.902,
+      "minY": -1130.1733,
+      "maxY": 1130.1733
+    }
+  },
+  "b302eb62-da9a-480b-a409-3c89df8c1a04": {
+    "name": "Origin",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "bae4df14-4f4a-424c-aac1-2f795c807146": {
+    "name": "Critical Dewpoint",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "bb7b78ae-3468-46ce-b5ba-cca61c3a338a": {
+    "name": "High Ground",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "c395f3ac-4614-45f9-a83a-56f69e8ae962": {
+    "name": "Aquarius",
+    "bounds": {
+      "minX": -39.014282,
+      "maxX": 38.79729,
+      "minY": -27.861597,
+      "maxY": 18.353075
+    }
+  },
+  "c494ef7c-d203-42a9-9c0f-b3f576334501": {
+    "name": "Highpower",
+    "bounds": {
+      "minX": -1753.5928,
+      "maxX": 2287.1992,
+      "minY": -2474.1824,
+      "maxY": 3033.661
+    }
+  },
+  "c5ac9f12-660e-4f1a-83e7-2e7536bbcb04": {
+    "name": "Perilous",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "cd08bc7a-7ba5-4502-be87-c58b641fc94d": {
+    "name": "Salvation",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "cf034ec8-ee47-43c2-b2e8-4751c22b3d4d": {
+    "name": "Houseki",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "cfd90b63-62fd-441a-8015-8d7804b9c3c3": {
+    "name": "Dynasty",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "d035fc3e-f298-4c14-9487-465be2e1dc1f": {
+    "name": "Empyrean",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "d39600e2-3c35-4a3a-bdf5-7b3cbdde98e1": {
+    "name": "Detachment",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "dd600260-d91c-4d77-9990-3f35873c90a1": {
+    "name": "Argyle",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "df7dbf08-b8de-4ade-9d7f-1947128c9ae4": {
+    "name": "Kiken'na",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "e23ea388-9bcb-4180-a0dc-fbe987751b9e": {
+    "name": "Streets - Ranked",
+    "bounds": {
+      "minX": -24.32224,
+      "maxX": 27.407486,
+      "minY": -23.018236,
+      "maxY": 29.866623
+    }
+  },
+  "e4bb06db-065f-4902-b93b-d8dac315eac4": {
+    "name": "Dredge",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "e6cbfe01-665b-4a8c-bf3a-d63a65a7c890": {
+    "name": "Breaker",
+    "bounds": {
+      "minX": -50.430653,
+      "maxX": 46.284206,
+      "minY": -59.508266,
+      "maxY": 72.88043
+    }
+  },
+  "e859cf75-9b8a-429a-91be-2376681c8537": {
+    "name": "Catalyst",
+    "bounds": {
+      "minX": -250,
+      "maxX": 47.489002,
+      "minY": -250,
+      "maxY": 158.4008
+    }
+  },
+  "e8d56863-9ad4-4efe-9059-81270884589c": {
+    "name": "Forest",
+    "bounds": {
+      "minX": -59.680088,
+      "maxX": 25.232569,
+      "minY": -42.27246,
+      "maxY": 51.440674
+    }
+  },
+  "e9a5a982-6c4e-4db6-9383-7b03671460eb": {
+    "name": "Behemoth",
+    "bounds": {
+      "minX": -621.9919,
+      "maxX": 510.3757,
+      "minY": -664.6657,
+      "maxY": 566.11115
+    }
+  },
+  "ecbb3aa1-6227-43c7-8cf8-ce62d1a988f0": {
+    "name": "Highpower Heavies",
+    "bounds": {
+      "minX": -1753.5928,
+      "maxX": 2287.1992,
+      "minY": -2474.1824,
+      "maxY": 3033.661
+    }
+  },
+  "edcd4467-6846-455f-ac44-f1034476f774": {
+    "name": "Takamanohara",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "f1cc3b4e-471c-4ec5-b855-1db7d9e6ce42": {
+    "name": "Solitude",
+    "bounds": {
+      "minX": -231.00145,
+      "maxX": 231.63503,
+      "minY": -227.08232,
+      "maxY": 226.34886
+    }
+  },
+  "f566aa62-afe4-4f33-b44f-7a314cb23f9b": {
+    "name": "Oasis Firefight",
+    "bounds": {
+      "minX": -191.43637,
+      "maxX": 146.81325,
+      "minY": -151.62828,
+      "maxY": 140.49544
+    }
+  },
+  "f7e8cde9-0c0a-487c-94a3-61bfa0f20465": {
+    "name": "Catalyst",
+    "bounds": {
+      "minX": -250,
+      "maxX": 47.489002,
+      "minY": -250,
+      "maxY": 158.4008
+    }
+  }
+}

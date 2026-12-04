@@ -43,7 +43,7 @@ Repeat for every map with a floor plan that matches a map entry in `data/backgro
 
 ## Apply the Shared Color Grade
 
-All 90 backgrounds, including legacy and Cartographer-derived images, use the same Halo Query slate grade. For each pixel, compute normalized luminance `L = 0.2126R + 0.7152G + 0.0722B`, with RGB channels normalized to 0..1, then linearly interpolate the output RGB between these stops:
+All 90 backgrounds, including legacy and Cartographer-derived images, use the same slate color grade. For each pixel, compute normalized luminance `L = 0.2126R + 0.7152G + 0.0722B`, with RGB channels normalized to 0..1, then linearly interpolate the output RGB between these stops:
 
 | Luminance | Output color |
 | --------- | ------------ |

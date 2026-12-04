@@ -1,32 +1,13 @@
-import catalog from '../data/objectives.json';
+import catalog from '../data/film-coordinates.json';
 import weaponPadCatalog from '../data/weapon-pads.json';
 import backgroundCatalog from '../data/backgrounds.json';
 import filmLayouts from '../data/film-layouts.json';
-
-interface CatalogShape {
-  family: string;
-  halfX?: number;
-  halfY?: number;
-  fwdX?: number;
-  fwdY?: number;
-  radius?: number;
-}
-
-interface CatalogObjective {
-  role: string;
-  team: number;
-  x: number;
-  y: number;
-  z: number;
-  shape?: CatalogShape;
-}
 
 interface CatalogEntry {
   name: string;
   bounds: { minX: number; maxX: number; minY: number; maxY: number };
   /** Present only for maps whose position layout detection cannot recover. */
   quant?: { axisWidths: number[]; regionIndexBits: number };
-  objectives: CatalogObjective[];
 }
 
 /** The film position layout of a map that needs one supplied, if any. */
@@ -79,9 +60,6 @@ export interface MapObjective {
   radius?: number;
 }
 
-// Static objective placements were extracted from the game's map variants
-// (via LevelUp's map_objectives catalog) in world units. Film positions are
-// normalized to the map's quantization bounds, so they are converted here.
 /** Values of the Halo Infinite API's GameVariantCategory that have map objectives. */
 export const GameVariantCategory = {
   MultiplayerStrongholds: 11,
@@ -114,27 +92,6 @@ const MAP_ALIASES: Record<string, string> = {
   '298d5036-cd43-47b3-a4bd-31e127566593':
     '3e1e4cec-4f2c-44c6-b8d2-96b85c66c702',
 };
-
-const ROLES_BY_CATEGORY: Partial<Record<number, string[]>> = {
-  [GameVariantCategory.MultiplayerCtf]: ['flag_spawn', 'flag_delivery'],
-  [GameVariantCategory.MultiplayerOddball]: ['oddball_spawn'],
-  [GameVariantCategory.MultiplayerStrongholds]: ['strongholds_zone'],
-  [GameVariantCategory.MultiplayerKingOfTheHill]: ['hill'],
-  [GameVariantCategory.MultiplayerExtraction]: ['extraction_zone'],
-  [GameVariantCategory.MultiplayerStockpile]: ['stockpile_socket'],
-};
-
-/** Roles whose objects are points to touch rather than areas to hold. */
-const POINT_ROLES = new Set([
-  'flag_spawn',
-  'flag_delivery',
-  'oddball_spawn',
-  'stockpile_socket',
-]);
-
-function isPointRole(role: string) {
-  return POINT_ROLES.has(role);
-}
 
 /** Normalized film units per world meter along x, or undefined for an uncatalogued map. */
 export function normalizedPerMeter(mapId: string): number | undefined {
@@ -194,53 +151,6 @@ export function mapBackgroundFor(mapId: string): MapBackground | undefined {
     maxY: (cal.originY - minY) / spanY,
     xToYUnitRatio: spanX / spanY,
   };
-}
-
-export function mapObjectivesFor(
-  mapId: string,
-  category: number,
-): MapObjective[] {
-  const roles = ROLES_BY_CATEGORY[category];
-  const entry = maps[MAP_ALIASES[mapId] ?? mapId];
-  if (!roles || !entry) return [];
-  const { minX, maxX, minY, maxY } = entry.bounds;
-  const spanX = maxX - minX;
-  const spanY = maxY - minY;
-  const nx = (x: number) => (x - minX) / spanX;
-  const ny = (y: number) => (y - minY) / spanY;
-  return entry.objectives
-    .filter((o) => roles.includes(o.role))
-    .map((o): MapObjective => {
-      const point = isPointRole(o.role);
-      const base = {
-        role: o.role,
-        point,
-        team: o.team,
-        x: nx(o.x),
-        y: ny(o.y),
-      };
-      const { shape } = o;
-      if (point || !shape) return base;
-      if (shape.family === 'box') {
-        const hx = shape.halfX ?? 0;
-        const hy = shape.halfY ?? 0;
-        const len = Math.hypot(shape.fwdX ?? 1, shape.fwdY ?? 0) || 1;
-        const fx = (shape.fwdX ?? 1) / len;
-        const fy = (shape.fwdY ?? 0) / len;
-        const corners: [number, number][] = [
-          [hx, hy],
-          [hx, -hy],
-          [-hx, -hy],
-          [-hx, hy],
-        ];
-        const polygon = corners.map(([a, b]): [number, number] => [
-          nx(o.x + a * fx - b * fy),
-          ny(o.y + a * fy + b * fx),
-        ]);
-        return { ...base, polygon };
-      }
-      return { ...base, radius: (shape.radius ?? 2) / spanX };
-    });
 }
 
 /**
