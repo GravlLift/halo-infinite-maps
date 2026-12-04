@@ -159,6 +159,29 @@ describe('ranked Catalyst', () => {
   });
 });
 
+describe('ranked Origin', () => {
+  it('uses the Origin team flag spawns and film coordinates', () => {
+    const ranked = '46a8319c-2c63-46ee-9382-788906dcb049';
+    const origin = 'b302eb62-da9a-480b-a409-3c89df8c1a04';
+    const objectives = mapObjectivesFor(
+      ranked,
+      GameVariantCategory.MultiplayerCtf,
+    );
+    assert.deepEqual(
+      objectives
+        .filter((objective) => objective.role === 'flag_spawn')
+        .map((objective) => objective.team),
+      [0, 1],
+    );
+    assert.deepEqual(
+      objectives,
+      mapObjectivesFor(origin, GameVariantCategory.MultiplayerCtf),
+    );
+    assert.equal(normalizedPerMeter(ranked), normalizedPerMeter(origin));
+    assert.deepEqual(filmPlaneBoundsFor(ranked), filmPlaneBoundsFor(origin));
+  });
+});
+
 describe('weaponPadsFor', () => {
   it('returns normalized pads for a catalogued map', () => {
     const pads = weaponPadsFor('4a5e5612-2b2e-4375-a0b3-9335a68815f3');

@@ -108,6 +108,8 @@ const MAP_ALIASES: Record<string, string> = {
   // Catalyst (ranked variant)
   '74b8c681-a3b0-422b-9fea-c111d3c979da':
     'e859cf75-9b8a-429a-91be-2376681c8537',
+  '46a8319c-2c63-46ee-9382-788906dcb049':
+    'b302eb62-da9a-480b-a409-3c89df8c1a04',
   // Bazaar API asset ID
   '298d5036-cd43-47b3-a4bd-31e127566593':
     '3e1e4cec-4f2c-44c6-b8d2-96b85c66c702',
